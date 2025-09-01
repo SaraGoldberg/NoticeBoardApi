@@ -1,0 +1,135 @@
+[
+  {
+    "Id": 1,
+    "Title": "Concert in the Park",
+    "Content": "Free outdoor concert this Saturday evening. Bring your friends!",
+    "Author": "David Cohen",
+    "AuthorUrl": null,
+    "CreatedAt": "2025-08-30T10:30:00Z",
+    "IsActive": true,
+    "Priority": 3,
+    "Category": "Events",
+    "ImageUrl": "https://media.istockphoto.com/id/155731999/photo/central-park.jpg?s=612x612&w=0&k=20&c=qhy6ImVi9MCC2GH80tskCwDsCHGODLxRAqsP0ThwG_A=",
+    "Location": {
+      "Latitude": 32.0853,
+      "Longitude": 34.7818,
+      "Address": "City Park, Main Square",
+      "City": "Tel Aviv",
+      "Country": "Israel"
+    }
+  },
+  {
+    "Id": 2,
+    "Title": "Lost Cat",
+    "Content": "Small grey cat, very friendly. Last seen near the neighborhood park.",
+    "Author": "Maya Levi",
+    "AuthorUrl": null,
+    "CreatedAt": "2025-08-29T14:15:00Z",
+    "IsActive": true,
+    "Priority": 4,
+    "Category": "Lost & Found",
+    "ImageUrl": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcS3hkdkIWpUU130P0d7Ns2dymQ_n1HgjsAgwBtdGwxF1RCKVSPooqPe5nATqwEOknVpAfNORESgw805o0Lje2Zqe7O2e1V-Gv9pI4LLKa5xMw",
+    "Location": {
+      "Latitude": 31.7683,
+      "Longitude": 35.2137,
+      "Address": "Gan Ha'atzmaut 5",
+      "City": "Jerusalem",
+      "Country": "Israel"
+    }
+  },
+  {
+    "Id": 3,
+    "Title": "Yoga Classes",
+    "Content": "Join our beginner-friendly yoga classes every Wednesday evening.",
+    "Author": "Ella Shalev",
+    "AuthorUrl": null,
+    "CreatedAt": "2025-08-28T09:00:00Z",
+    "IsActive": true,
+    "Priority": 2,
+    "Category": "Health & Fitness",
+    "ImageUrl": null,
+    "Location": {
+      "Latitude": 32.0853,
+      "Longitude": 34.7818,
+      "Address": "Wellness Center, HaYarkon St 22",
+      "City": "Tel Aviv",
+      "Country": "Israel"
+    }
+  },
+  {
+    "Id": 4,
+    "Title": "Table for Sale",
+    "Content": "Beautiful wooden table for sale, in excellent condition.",
+    "Author": "Shira Karni",
+    "AuthorUrl": null,
+    "CreatedAt": "2025-08-31T05:47:59Z",
+    "IsActive": true,
+    "Priority": 5,
+    "Category": "Sales",
+    "ImageUrl": "https://www.rcity.co.il/wp-content/uploads/2024/04/%E2%80%8F%E2%80%8F%D7%A9%D7%95%D7%9C%D7%97%D7%9F-%D7%A8%D7%95%D7%93%D7%95%D7%A1-%D7%A9%D7%97%D7%95-%D7%A8%D7%94%D7%99%D7%98%D7%99-%D7%94%D7%A1%D7%99%D7%98%D7%99-%D7%A0%D7%95%D7%A9%D7%90-676x342.jpg",
+    "Location": {
+      "Latitude": 32.0853,
+      "Longitude": 34.7818,
+      "Address": "Harav Kahaneman 12",
+      "City": "Jerusalem",
+      "Country": "Israel"
+    }
+  },
+  {
+    "Id": 5,
+    "Title": "Community Meeting",
+    "Content": "Neighborhood meeting to discuss upcoming events and improvements.",
+    "Author": "Noam Ben-Ari",
+    "AuthorUrl": null,
+    "CreatedAt": "2025-08-31T19:05:22Z",
+    "IsActive": true,
+    "Priority": 3,
+    "Category": "Events",
+    "ImageUrl": null,
+    "Location": {
+      "Latitude": 31.252,
+      "Longitude": 34.7913,
+      "Address": "Community Hall, Ben Gurion St 14",
+      "City": "Ashdod",
+      "Country": "Israel"
+    }
+  },
+  {
+    "Id": 6,
+    "Title": "Found Keys",
+    "Content": "Set of keys found near the main square. Please contact to retrieve.",
+    "Author": "Maya Levi",
+    "AuthorUrl": null,
+    "CreatedAt": "2025-08-30T16:00:00Z",
+    "IsActive": true,
+    "Priority": 1,
+    "Category": "Lost & Found",
+    "ImageUrl": null,
+    "Location": {
+      "Latitude": 32.0853,
+      "Longitude": 34.7818,
+      "Address": "Main Square",
+      "City": "Tel Aviv",
+      "Country": "Israel"
+    }
+  },
+  {
+    "Id": 7,
+    "Title": "Garage Sale",
+    "Content": "Selling various household items this weekend. Come by early!",
+    "Author": "Ella Shalev",
+    "AuthorUrl": null,
+    "CreatedAt": "2025-08-28T09:30:00Z",
+    "IsActive": true,
+    "Priority": 3,
+    "Category": "Sales",
+    "ImageUrl": null,
+    "Location": {
+      "Latitude": 31.9381,
+      "Longitude": 34.8979,
+      "Address": "Moshe Rabbeinu St",
+      "City": "Lod",
+      "Country": "Israel"
+    }
+  }
+]
